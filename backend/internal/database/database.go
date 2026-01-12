@@ -117,14 +117,14 @@ func SeedDemoData(userID int64) error {
 		{
 			name:        "JSONPlaceholder",
 			intType:     "api_key",
-			endpoint:    "https://jsonplaceholder.typicode.com/posts",
-			description: "Fake REST API for testing. Try GET to fetch posts.",
+			endpoint:    "https://jsonplaceholder.typicode.com/posts/1",
+			description: "Fake REST API for testing. Returns a single post.",
 		},
 		{
-			name:        "HTTPBin",
+			name:        "HTTPBin GET",
 			intType:     "webhook",
-			endpoint:    "https://httpbin.org/post",
-			description: "HTTP testing service. Echoes back your request data.",
+			endpoint:    "https://httpbin.org/get",
+			description: "HTTP testing service. Echoes back request headers.",
 		},
 		{
 			name:        "Cat Facts",
@@ -139,10 +139,10 @@ func SeedDemoData(userID int64) error {
 			description: "Random dog images API. Returns a random dog picture URL.",
 		},
 		{
-			name:        "ReqRes Users",
+			name:        "Random User",
 			intType:     "api_key",
-			endpoint:    "https://reqres.in/api/users",
-			description: "Fake user API. Supports GET, POST, PUT, DELETE.",
+			endpoint:    "https://randomuser.me/api/",
+			description: "Generates random user profile data.",
 		},
 	}
 
